@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster GG · Флагмания</title>
+    <!-- Подключаем файл со стилями -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- ЛЕВАЯ ПАНЕЛЬ -->
+        <div class="left-panel">
+            <div class="timer-box">
+                <div class="timer-display" id="timerDisplay">05:00</div>
+                <div class="timer-actions">
+                    <button class="timer-btn start" id="startTimer">Старт</button>
+                    <button class="timer-btn pause" id="pauseTimer">Пауза</button>
+                    <button class="timer-btn reset" id="resetTimer">Сброс</button>
+                    <button class="timer-btn" id="add30">+30с</button>
+                    <button class="timer-btn" id="sub30">-30с</button>
+                    <button class="timer-btn" id="add60">+1м</button>
+                    <button class="timer-btn" id="sub60">-1м</button>
+                </div>
+            </div>
+
+            <div class="score-panel">
+                <h2>⚡ ДОБАВИТЬ БАЛЛЫ ⚡</h2>
+                <div class="country-list" id="countryList"></div>
+                <button class="reset-global" id="resetGame">🔄 ЗАНОВО</button>
+            </div>
+        </div>
+
+        <!-- ЦЕНТР с большим кругом -->
+        <div class="play-field">
+            <div class="big-circle" id="bigCircle">
+                <div class="center-logo">MONSTER GG</div>
+                <!-- сюда через js вставятся шарики -->
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ ПАНЕЛЬ -->
+        <div class="right-panel">
+            <div class="top-box">
+                <h3>🥇 ТОП ПО ОЧКАМ 🥇</h3>
+                <div id="medalTop"></div>
+            </div>
+            <div class="top-box">
+                <h3>🏆 ТОП ПОБЕД 🏆</h3>
+                <div id="winTop"></div>
+                <!-- Новая кнопка сброса побед -->
+                <button class="reset-wins-btn" id="resetWinsBtn">🗑️ СБРОСИТЬ ПОБЕДЫ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключаем файл со скриптами -->
+    <script src="script.js"></script>
+</body>
+</html>
